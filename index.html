@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Project - Payment Link</title>
+    <style>
+        /* CSS to style the link like a professional payment button */
+        .pay-button {
+            display: inline-block;
+            background-color: #0056b3; /* Professional corporate blue */
+            color: #ffffff;
+            text-decoration: none;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+            padding: 14px 28px;
+            border-radius: 6px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: background-color 0.3s ease, transform 0.1s ease;
+        }
+
+        /* Hover effect for better user experience */
+        .pay-button:hover {
+            background-color: #004494;
+            cursor: pointer;
+        }
+
+        /* Click effect */
+        .pay-button:active {
+            transform: translateY(2px);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- The href attribute uses 'mailto:' to link to the provided email address -->
+    <a href="mailto:Qesonetrust@gmail.com?subject=Payment Acceptance - $18,700" class="pay-button">
+        Pay to accept $18,700
+    </a>
+
+</body>
+</html>
